@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "face_intro",
+    "hook_description": "A man speaks directly to the camera from inside a red car, telling someone to pack their bags.",
+    "format": "ugc",
+    "angle": "problem_solution",
+    "cta": "signup_download",
+    "face_first_second": true
+  },
+  "latency_s": 10.99,
+  "retries": 0,
+  "input_tokens": 3525,
+  "output_tokens": 82,
+  "model": "gemini-3.5-flash-lite"
+}

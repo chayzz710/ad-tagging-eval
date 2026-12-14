@@ -1,0 +1,12 @@
+ad_id,brand,library_id,ad_url,started_running,days_running,filename,split,notes
+ad001,Brigit,1612678673878770,https://www.facebook.com/ads/library/?id=1612678673878770,,,ad001.mp4,dev,
+ad002,Brigit,1420004986986573,https://www.facebook.com/ads/library/?id=1420004986986573,,,ad002.mp4,dev,
+ad003,Brigit,1140756515110290,https://www.facebook.com/ads/library/?id=1140756515110290,,,ad003.mp4,dev,
+ad004,Brigit,987989800571903,https://www.facebook.com/ads/library/?id=987989800571903,,,ad004.mp4,dev,
+ad005,RawMontana,2360918661375002,https://www.facebook.com/ads/library/?id=2360918661375002,,,ad005.mp4,dev,
+ad006,Rocket Money,1396861702621499,https://www.facebook.com/ads/library/?id=1396861702621499,,,ad006.mp4,dev,silent
+ad007,Rocket Money,1584736359858662,https://www.facebook.com/ads/library/?id=1584736359858662,,,ad007.mp4,dev,
+ad008,Rocket Money,2159954477945647,https://www.facebook.com/ads/library/?id=2159954477945647,,,ad008.mp4,dev,
+ad009,Rocket Money,2294407884715452,https://www.facebook.com/ads/library/?id=2294407884715452,,,ad009.mp4,dev,
+ad010,Rocket Money,2748323682264517,https://www.facebook.com/ads/library/?id=2748323682264517,,,ad010.mp4,dev,
+

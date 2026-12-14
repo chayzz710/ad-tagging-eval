@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "pain_point",
+    "hook_description": "A low bank account balance alert and negative net worth are shown on a screen.",
+    "format": "product_demo",
+    "angle": "problem_solution",
+    "cta": "signup_download",
+    "face_first_second": false
+  },
+  "latency_s": 10.36,
+  "retries": 0,
+  "input_tokens": 24259,
+  "output_tokens": 79,
+  "model": "gemini-3.5-flash-lite"
+}

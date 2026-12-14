@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "product_first",
+    "hook_description": "The video starts by displaying the Brigit app screen showing a $250.00 cash advance offer with a tap to accept button.",
+    "format": "product_demo",
+    "angle": "benefit_outcome",
+    "cta": "signup_download",
+    "face_first_second": false
+  },
+  "latency_s": 4.21,
+  "retries": 0,
+  "input_tokens": 10410,
+  "output_tokens": 92,
+  "model": "gemini-3.5-flash-lite"
+}

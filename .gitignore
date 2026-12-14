@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+
+# Ad videos and derived data (owned by advertisers, and large)
+data/videos/*
+!data/videos/.gitkeep
+data/frames/*
+!data/frames/.gitkeep
+data/processed.json
+
+# Temp audio
+*.mp3
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "text_led",
+    "hook_description": "A group of friends sitting together while text overlay says POV: finding out whos the richest in the friend group.",
+    "format": "ugc",
+    "angle": "benefit_outcome",
+    "cta": "signup_download",
+    "face_first_second": true
+  },
+  "latency_s": 16.09,
+  "retries": 0,
+  "input_tokens": 48285,
+  "output_tokens": 84,
+  "model": "gemini-3.5-flash-lite"
+}

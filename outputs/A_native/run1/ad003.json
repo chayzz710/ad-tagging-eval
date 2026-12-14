@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "pain_point",
+    "hook_description": "A woman's card is declined at the grocery store checkout counter.",
+    "format": "lifestyle_montage",
+    "angle": "problem_solution",
+    "cta": "signup_download",
+    "face_first_second": true
+  },
+  "latency_s": 2.26,
+  "retries": 0,
+  "input_tokens": 1796,
+  "output_tokens": 78,
+  "model": "gemini-3.5-flash-lite"
+}

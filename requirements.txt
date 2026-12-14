@@ -1,0 +1,6 @@
+google-genai
+groq
+pydantic
+opencv-python
+scenedetect
+python-dotenv
