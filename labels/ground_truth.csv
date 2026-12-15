@@ -9,3 +9,23 @@ ad007,product_first,motion_graphics,benefit_outcome,none,false,0
 ad008,text_led,ugc,feature_explainer,signup_download,true,5
 ad009,pain_point,product_demo,problem_solution,signup_download,false,15,number shows low balance = pain; not claim
 ad010,text_led,ugc,benefit_outcome,signup_download,true,1
+ad011,bold_claim,motion_graphics,benefit_outcome,signup_download,false,1,
+ad012,bold_claim,ugc,benefit_outcome,signup_download,true,5,
+ad013,face_intro,ugc,problem_solution,none,true,11,
+ad014,face_intro,ugc,benefit_outcome,signup_download,true,1,
+ad015,face_intro,ugc,benefit_outcome,signup_download,true,1,
+ad016,face_intro,talking_head,comparision,none,true,9,
+ad017,bold_claim,motion_graphics,benefit_outcome,signup_download,false,0,
+ad018,bold_claim,motion_graphics,benefit_outcome,signup_download,false,0,
+ad019,bold_claim,motion_graphics,benefit_outcome,signup_download,false,1,
+ad020,bold_claim,motion_graphics,benefit_outcome,signup_download,false,1,
+ad021,bold_claim,motion_graphics,benefit_outcome,signup_download,false,1,
+ad022,bold_claim,motion_graphics,benefit_outcome,signup_download,false,1,
+ad023,face_intro,ugc,benefit_outcome,signup_download,true,9,
+ad024,pain_point,talking_head,problem_solution,signup_download,true,6,
+ad025,bold_claim,motion_graphics,benefit_outcome,signup_download,false,3,
+ad026,face_intro,testimonial,benefit_outcome,signup_download,true,0,
+ad027,face_intro,testimonial,benefit_outcome,learn_more,true,0,
+ad028,face_intro,testimonial,benefit_outcome,signup_download,true,10,
+ad029,face_intro,testimonial,benefit_outcome,signup_download,true,8,
+ad030,face_into,testimonial,social_proof,none,true,4,
