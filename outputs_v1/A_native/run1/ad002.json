@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "text_led",
+    "hook_description": "An animated character faces insufficient funds at the grocery checkout while on-screen text reads POV you need groceries AND cash.",
+    "format": "motion_graphics",
+    "angle": "problem_solution",
+    "cta": "signup_download",
+    "face_first_second": false
+  },
+  "latency_s": 5.51,
+  "retries": 0,
+  "input_tokens": 2615,
+  "output_tokens": 86,
+  "model": "gemini-3.5-flash-lite"
+}

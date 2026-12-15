@@ -1,15 +1,15 @@
 {
   "tags": {
-    "hook_type": "product_first",
-    "hook_description": "The app interface is shown immediately displaying a notification that Brigit sent you 250 dollars.",
-    "format": "product_demo",
+    "hook_type": "bold_claim",
+    "hook_description": "The video opens with a prominent app screen displaying a bold dollar amount of $250.00 sent by Brigit.",
+    "format": "motion_graphics",
     "angle": "benefit_outcome",
     "cta": "signup_download",
     "face_first_second": false
   },
-  "latency_s": 4.7,
+  "latency_s": 4.53,
   "retries": 0,
-  "input_tokens": 10410,
-  "output_tokens": 83,
+  "input_tokens": 10564,
+  "output_tokens": 89,
   "model": "gemini-3.5-flash-lite"
 }

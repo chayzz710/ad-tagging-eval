@@ -25,8 +25,12 @@ ROOT = Path(__file__).resolve().parent.parent
 MODEL = os.environ.get("MODEL", "gemini-2.5-flash")  # check current model names
 SETUPS = ["A_native", "B_dense", "C_sparse"]
 
-client = genai.Client()  # reads GEMINI_API_KEY
-
+client = genai.Client(
+    http_options=types.HttpOptions(
+        timeout=90_000,  # milliseconds: give up on a call after 90s
+        retry_options=types.HttpRetryOptions(attempts=1),  # no hidden SDK retries
+    )
+)
 
 def upload_video(path: Path):
     f = client.files.upload(file=str(path))
@@ -68,10 +72,14 @@ def generate_with_retry(contents, max_tries=5):
                 ),
             )
             return resp, time.time() - start, attempt
-        except errors.APIError as e:
-            if e.code in (429, 500, 503) and attempt < max_tries - 1:
+        except Exception as e:
+            retryable = (
+                (isinstance(e, errors.APIError) and e.code in (429, 500, 503))
+                or "timeout" in type(e).__name__.lower()
+            )
+            if retryable and attempt < max_tries - 1:
                 wait = 10 * 2 ** attempt
-                print(f"  {e.code} error, retrying in {wait}s")
+                print(f"  {type(e).__name__}, retrying in {wait}s")
                 time.sleep(wait)
             else:
                 raise

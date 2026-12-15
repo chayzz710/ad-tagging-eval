@@ -1,0 +1,4 @@
+setup,n,hook_type,format,angle,cta,face_first_second,avg_latency_s,avg_input_tokens,cost_per_ad_usd
+A_native,10,0.5,0.5,0.4,0.9,1,5.47,2124,0.0
+B_dense,10,0.8,0.5,0.5,0.9,1,10.82,25182,0.0
+C_sparse,10,0.7,0.4,0.6,0.9,1,6.67,10864,0.0

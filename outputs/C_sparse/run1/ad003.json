@@ -1,15 +1,15 @@
 {
   "tags": {
     "hook_type": "pain_point",
-    "hook_description": "A woman attempts to pay at a grocery store checkout, but her transaction gets declined.",
+    "hook_description": "A woman at the grocery checkout attempts to pay with her phone, but the transaction gets declined.",
     "format": "lifestyle_montage",
     "angle": "problem_solution",
     "cta": "signup_download",
     "face_first_second": true
   },
-  "latency_s": 13.12,
+  "latency_s": 4.73,
   "retries": 0,
-  "input_tokens": 11569,
-  "output_tokens": 81,
+  "input_tokens": 11723,
+  "output_tokens": 83,
   "model": "gemini-3.5-flash-lite"
 }

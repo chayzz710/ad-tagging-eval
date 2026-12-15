@@ -1,15 +1,15 @@
 {
   "tags": {
-    "hook_type": "text_led",
-    "hook_description": "Large text stating Me calculating how much I can spend appears over a person's head.",
+    "hook_type": "pain_point",
+    "hook_description": "A man calculates his monthly bills and subscriptions with anxious on-screen text.",
     "format": "ugc",
     "angle": "problem_solution",
     "cta": "signup_download",
     "face_first_second": true
   },
-  "latency_s": 11.67,
+  "latency_s": 7.3,
   "retries": 0,
-  "input_tokens": 23169,
-  "output_tokens": 66,
+  "input_tokens": 23323,
+  "output_tokens": 77,
   "model": "gemini-3.5-flash-lite"
 }

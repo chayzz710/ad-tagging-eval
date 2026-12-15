@@ -1,15 +1,15 @@
 {
   "tags": {
-    "hook_type": "product_first",
-    "hook_description": "The app interface and widget are immediately shown on the smartphone screen in the first second.",
-    "format": "product_demo",
-    "angle": "feature_explainer",
+    "hook_type": "text_led",
+    "hook_description": "Large text appears on screen saying Know what is safe to spend while showcasing an app widget.",
+    "format": "motion_graphics",
+    "angle": "benefit_outcome",
     "cta": "none",
     "face_first_second": false
   },
-  "latency_s": 3.33,
+  "latency_s": 3.3,
   "retries": 0,
-  "input_tokens": 761,
+  "input_tokens": 915,
   "output_tokens": 79,
   "model": "gemini-3.5-flash-lite"
 }

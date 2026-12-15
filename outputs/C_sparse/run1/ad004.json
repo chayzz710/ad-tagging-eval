@@ -1,15 +1,15 @@
 {
   "tags": {
-    "hook_type": "product_first",
-    "hook_description": "The app interface is shown immediately with a notification that $250.00 has been sent.",
-    "format": "product_demo",
+    "hook_type": "bold_claim",
+    "hook_description": "The video starts by displaying a bold financial amount of $250.00 from the Brigit app.",
+    "format": "motion_graphics",
     "angle": "benefit_outcome",
     "cta": "signup_download",
     "face_first_second": false
   },
-  "latency_s": 4.28,
-  "retries": 0,
-  "input_tokens": 2671,
-  "output_tokens": 84,
+  "latency_s": 14.03,
+  "retries": 1,
+  "input_tokens": 2825,
+  "output_tokens": 86,
   "model": "gemini-3.5-flash-lite"
 }

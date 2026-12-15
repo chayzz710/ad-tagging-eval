@@ -1,15 +1,15 @@
 {
   "tags": {
     "hook_type": "text_led",
-    "hook_description": "A creator sits at a desk reacting with decreasing numbers starting from $20,000 to show diminishing savings.",
-    "format": "ugc",
+    "hook_description": "A man looking thoughtfully at the camera with large on-screen text reading 'my reaction based on how much you say you have in your savings'.",
+    "format": "talking_head",
     "angle": "problem_solution",
     "cta": "signup_download",
     "face_first_second": true
   },
-  "latency_s": 20.98,
-  "retries": 1,
-  "input_tokens": 23692,
-  "output_tokens": 86,
+  "latency_s": 11.54,
+  "retries": 0,
+  "input_tokens": 23846,
+  "output_tokens": 93,
   "model": "gemini-3.5-flash-lite"
 }

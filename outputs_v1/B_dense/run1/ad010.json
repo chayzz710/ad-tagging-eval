@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "text_led",
+    "hook_description": "A creator sits at a desk reacting with decreasing numbers starting from $20,000 to show diminishing savings.",
+    "format": "ugc",
+    "angle": "problem_solution",
+    "cta": "signup_download",
+    "face_first_second": true
+  },
+  "latency_s": 20.98,
+  "retries": 1,
+  "input_tokens": 23692,
+  "output_tokens": 86,
+  "model": "gemini-3.5-flash-lite"
+}

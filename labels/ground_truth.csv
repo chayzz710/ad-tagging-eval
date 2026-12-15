@@ -1,1 +1,11 @@
 ad_id,hook_type,format,angle,cta,face_first_second,manual_cut_count,notes
+ad001,bold_claim,motion_graphics,benefit_outcome,signup_download,false,0, 
+ad002,pain_point,motion_graphics,problem_solution,signup_download,false,2, 
+ad003,pain_point,ugc,problem_solution, signup_download,true,8,
+ad004,bold_claim,motion_graphics,benefit_outcome,signup_download,false,0, 
+ad005,face_intro,ugc,feature_explainer,learn_more,true,7,face_first_second torn; relabeled face_intro from pattern_first after rewatch
+ad006,text_led,ugc,feature_explainer,signup_download,true,5,
+ad007,product_first,motion_graphics,benefit_outcome,none,false,0
+ad008,text_led,ugc,feature_explainer,signup_download,true,5
+ad009,pain_point,product_demo,problem_solution,signup_download,false,15,number shows low balance = pain; not claim
+ad010,text_led,ugc,benefit_outcome,signup_download,true,1

@@ -1,15 +1,15 @@
 {
   "tags": {
     "hook_type": "pain_point",
-    "hook_description": "An animated customer is told her card has insufficient funds at the grocery checkout.",
+    "hook_description": "An animated stick figure is told their card has insufficient funds at the grocery store checkout.",
     "format": "motion_graphics",
     "angle": "problem_solution",
     "cta": "signup_download",
     "face_first_second": false
   },
-  "latency_s": 8.31,
+  "latency_s": 11.78,
   "retries": 0,
-  "input_tokens": 7222,
-  "output_tokens": 78,
+  "input_tokens": 7376,
+  "output_tokens": 80,
   "model": "gemini-3.5-flash-lite"
 }

@@ -1,15 +1,15 @@
 {
   "tags": {
     "hook_type": "text_led",
-    "hook_description": "Large on-screen text shows a relatable financial pain point while a creator is visible.",
+    "hook_description": "A person looks stressed while text on screen reads 'Me calculating how much I can spend once my bills and subscriptions hit next week'.",
     "format": "ugc",
     "angle": "problem_solution",
     "cta": "signup_download",
     "face_first_second": true
   },
-  "latency_s": 3.56,
+  "latency_s": 10.62,
   "retries": 0,
-  "input_tokens": 6984,
-  "output_tokens": 79,
+  "input_tokens": 7138,
+  "output_tokens": 89,
   "model": "gemini-3.5-flash-lite"
 }

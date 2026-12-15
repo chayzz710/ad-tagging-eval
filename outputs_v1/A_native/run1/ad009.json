@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "pain_point",
+    "hook_description": "A low bank balance alert is shown on screen, highlighting a common financial pain point.",
+    "format": "product_demo",
+    "angle": "problem_solution",
+    "cta": "signup_download",
+    "face_first_second": false
+  },
+  "latency_s": 5.32,
+  "retries": 0,
+  "input_tokens": 2627,
+  "output_tokens": 80,
+  "model": "gemini-3.5-flash-lite"
+}

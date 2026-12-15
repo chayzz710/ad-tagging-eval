@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "text_led",
+    "hook_description": "On-screen text introduces a funny reaction challenge based on savings amounts.",
+    "format": "ugc",
+    "angle": "problem_solution",
+    "cta": "signup_download",
+    "face_first_second": true
+  },
+  "latency_s": 6.49,
+  "retries": 0,
+  "input_tokens": 2061,
+  "output_tokens": 76,
+  "model": "gemini-3.5-flash-lite"
+}
