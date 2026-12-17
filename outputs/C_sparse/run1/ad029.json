@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "face_intro",
+    "hook_description": "A man in a car introduces himself and Lemonade Insurance in the first 3 seconds.",
+    "format": "ugc",
+    "angle": "benefit_outcome",
+    "cta": "learn_more",
+    "face_first_second": true
+  },
+  "latency_s": 7.23,
+  "retries": 0,
+  "input_tokens": 11867,
+  "output_tokens": 80,
+  "model": "gemini-3.5-flash-lite"
+}

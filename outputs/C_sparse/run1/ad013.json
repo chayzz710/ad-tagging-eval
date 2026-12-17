@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "face_intro",
+    "hook_description": "A man looks at the camera talking about his roommate.",
+    "format": "ugc",
+    "angle": "problem_solution",
+    "cta": "none",
+    "face_first_second": true
+  },
+  "latency_s": 5.78,
+  "retries": 0,
+  "input_tokens": 13998,
+  "output_tokens": 71,
+  "model": "gemini-3.5-flash-lite"
+}

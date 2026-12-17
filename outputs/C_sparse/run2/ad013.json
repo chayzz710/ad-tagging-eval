@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "face_intro",
+    "hook_description": "A man looks at the camera and speaks to introduce his roommate's annoying behavior.",
+    "format": "ugc",
+    "angle": "problem_solution",
+    "cta": "none",
+    "face_first_second": true
+  },
+  "latency_s": 62.86,
+  "retries": 0,
+  "input_tokens": 13998,
+  "output_tokens": 77,
+  "model": "gemini-3.5-flash-lite"
+}

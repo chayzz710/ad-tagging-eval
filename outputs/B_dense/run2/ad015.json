@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "bold_claim",
+    "hook_description": "A creator stands outdoors in the snow holding cash while stating a claim of getting up to $500 in 5 minutes or less.",
+    "format": "ugc",
+    "angle": "benefit_outcome",
+    "cta": "signup_download",
+    "face_first_second": true
+  },
+  "latency_s": 4.97,
+  "retries": 0,
+  "input_tokens": 17240,
+  "output_tokens": 90,
+  "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "bold_claim",
+    "hook_description": "A creator excitedly holds up cash showing $350 gained from the Dave app.",
+    "format": "ugc",
+    "angle": "benefit_outcome",
+    "cta": "signup_download",
+    "face_first_second": true
+  },
+  "latency_s": 3.1,
+  "retries": 0,
+  "input_tokens": 2132,
+  "output_tokens": 79,
+  "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "face_intro",
+    "hook_description": "Tiffany Pollard introduces herself to the camera and begins talking about taking care of people.",
+    "format": "ugc",
+    "angle": "problem_solution",
+    "cta": "learn_more",
+    "face_first_second": true
+  },
+  "latency_s": 30.86,
+  "retries": 0,
+  "input_tokens": 67337,
+  "output_tokens": 78,
+  "model": "gemini-3.5-flash-lite"
+}

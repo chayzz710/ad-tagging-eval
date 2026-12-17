@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "bold_claim",
+    "hook_description": "A striking offer text appears on screen stating open an account in 2 minutes and get up to $200.",
+    "format": "motion_graphics",
+    "angle": "offer_urgency",
+    "cta": "signup_download",
+    "face_first_second": false
+  },
+  "latency_s": 3.3,
+  "retries": 0,
+  "input_tokens": 1586,
+  "output_tokens": 88,
+  "model": "gemini-3.5-flash-lite"
+}

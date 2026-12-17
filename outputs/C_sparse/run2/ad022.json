@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "bold_claim",
+    "hook_description": "The video starts with large text and dollar amounts on a yellow background, highlighting cash amounts.",
+    "format": "motion_graphics",
+    "angle": "benefit_outcome",
+    "cta": "none",
+    "face_first_second": false
+  },
+  "latency_s": 3.25,
+  "retries": 0,
+  "input_tokens": 2824,
+  "output_tokens": 79,
+  "model": "gemini-3.5-flash-lite"
+}

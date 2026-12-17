@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "bold_claim",
+    "hook_description": "A green motion graphics screen features a bold text claim stating Up to 500 dollars in 5 minutes or less.",
+    "format": "motion_graphics",
+    "angle": "benefit_outcome",
+    "cta": "none",
+    "face_first_second": false
+  },
+  "latency_s": 1.82,
+  "retries": 0,
+  "input_tokens": 2826,
+  "output_tokens": 86,
+  "model": "gemini-3.5-flash-lite"
+}

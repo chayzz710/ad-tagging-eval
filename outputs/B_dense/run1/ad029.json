@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "face_intro",
+    "hook_description": "A man in a car speaks to the camera introducing Lemonade insurance.",
+    "format": "ugc",
+    "angle": "problem_solution",
+    "cta": "learn_more",
+    "face_first_second": true
+  },
+  "latency_s": 9.19,
+  "retries": 0,
+  "input_tokens": 33991,
+  "output_tokens": 76,
+  "model": "gemini-3.5-flash-lite"
+}

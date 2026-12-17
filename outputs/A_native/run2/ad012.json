@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "bold_claim",
+    "hook_description": "A woman holds up a stack of cash with text reading I got $350 Dave in the first 3 seconds.",
+    "format": "ugc",
+    "angle": "benefit_outcome",
+    "cta": "signup_download",
+    "face_first_second": true
+  },
+  "latency_s": 15.28,
+  "retries": 1,
+  "input_tokens": 2132,
+  "output_tokens": 87,
+  "model": "gemini-3.5-flash-lite"
+}

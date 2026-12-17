@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "text_led",
+    "hook_description": "A person holds golf signs and speaks to the camera with a POV text overlay.",
+    "format": "talking_head",
+    "angle": "brand_story",
+    "cta": "none",
+    "face_first_second": true
+  },
+  "latency_s": 12.21,
+  "retries": 0,
+  "input_tokens": 22604,
+  "output_tokens": 77,
+  "model": "gemini-3.5-flash-lite"
+}

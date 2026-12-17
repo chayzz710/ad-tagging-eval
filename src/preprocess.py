@@ -9,6 +9,9 @@ import os
 import subprocess
 from pathlib import Path
 
+from dotenv import load_dotenv
+load_dotenv(Path(__file__).resolve().parent.parent / ".env", override=True)
+
 import cv2
 from scenedetect import ContentDetector, detect
 

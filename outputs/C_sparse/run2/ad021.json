@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "bold_claim",
+    "hook_description": "The ad opens with text and dollar amount options on a yellow background, highlighting amounts like $50.",
+    "format": "motion_graphics",
+    "angle": "benefit_outcome",
+    "cta": "none",
+    "face_first_second": false
+  },
+  "latency_s": 1.7,
+  "retries": 0,
+  "input_tokens": 2824,
+  "output_tokens": 82,
+  "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "bold_claim",
+    "hook_description": "An animated bear introduces a bold offer of up to $500 in 5 minutes or less.",
+    "format": "motion_graphics",
+    "angle": "benefit_outcome",
+    "cta": "none",
+    "face_first_second": false
+  },
+  "latency_s": 15.45,
+  "retries": 1,
+  "input_tokens": 2826,
+  "output_tokens": 82,
+  "model": "gemini-3.5-flash-lite"
+}

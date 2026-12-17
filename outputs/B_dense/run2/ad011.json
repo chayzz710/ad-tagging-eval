@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "bold_claim",
+    "hook_description": "An animated bear character introduces an animated green screen displaying the bold text Up to $500 in 5 min or less.",
+    "format": "motion_graphics",
+    "angle": "benefit_outcome",
+    "cta": "signup_download",
+    "face_first_second": false
+  },
+  "latency_s": 6.93,
+  "retries": 0,
+  "input_tokens": 20525,
+  "output_tokens": 89,
+  "model": "gemini-3.5-flash-lite"
+}

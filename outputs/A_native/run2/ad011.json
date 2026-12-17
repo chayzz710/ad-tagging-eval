@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "bold_claim",
+    "hook_description": "An animated bear character introduces an on-screen text offering up to $500 in 5 minutes or less.",
+    "format": "motion_graphics",
+    "angle": "benefit_outcome",
+    "cta": "signup_download",
+    "face_first_second": false
+  },
+  "latency_s": 5.62,
+  "retries": 0,
+  "input_tokens": 1859,
+  "output_tokens": 87,
+  "model": "gemini-3.5-flash-lite"
+}

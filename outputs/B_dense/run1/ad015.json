@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "bold_claim",
+    "hook_description": "A man holding a wad of cash in the snow makes a bold claim about getting up to $500 in 5 minutes or less.",
+    "format": "ugc",
+    "angle": "benefit_outcome",
+    "cta": "signup_download",
+    "face_first_second": true
+  },
+  "latency_s": 21.11,
+  "retries": 1,
+  "input_tokens": 17240,
+  "output_tokens": 91,
+  "model": "gemini-3.5-flash-lite"
+}

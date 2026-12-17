@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "pain_point",
+    "hook_description": "A woman expresses frustration about needing money and not getting paid until next week.",
+    "format": "ugc",
+    "angle": "problem_solution",
+    "cta": "signup_download",
+    "face_first_second": true
+  },
+  "latency_s": 44.72,
+  "retries": 1,
+  "input_tokens": 33137,
+  "output_tokens": 77,
+  "model": "gemini-3.5-flash-lite"
+}

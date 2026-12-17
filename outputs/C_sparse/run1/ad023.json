@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "face_intro",
+    "hook_description": "A nurse speaks directly to the camera while walking down a hospital hallway.",
+    "format": "ugc",
+    "angle": "problem_solution",
+    "cta": "signup_download",
+    "face_first_second": true
+  },
+  "latency_s": 42.13,
+  "retries": 2,
+  "input_tokens": 11799,
+  "output_tokens": 76,
+  "model": "gemini-3.5-flash-lite"
+}

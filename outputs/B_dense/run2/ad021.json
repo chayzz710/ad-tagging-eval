@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "bold_claim",
+    "hook_description": "Large text and various dollar amounts are displayed highlighting potential earnings.",
+    "format": "motion_graphics",
+    "angle": "benefit_outcome",
+    "cta": "signup_download",
+    "face_first_second": false
+  },
+  "latency_s": 8.17,
+  "retries": 0,
+  "input_tokens": 13882,
+  "output_tokens": 75,
+  "model": "gemini-3.5-flash-lite"
+}

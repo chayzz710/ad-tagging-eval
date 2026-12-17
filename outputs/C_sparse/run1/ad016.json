@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "text_led",
+    "hook_description": "A person speaks to the camera while text on screen reads POV: You're crashing the Schwab Classic.",
+    "format": "talking_head",
+    "angle": "brand_story",
+    "cta": "none",
+    "face_first_second": true
+  },
+  "latency_s": 43.5,
+  "retries": 2,
+  "input_tokens": 13852,
+  "output_tokens": 82,
+  "model": "gemini-3.5-flash-lite"
+}

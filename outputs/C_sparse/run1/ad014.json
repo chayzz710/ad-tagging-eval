@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "question",
+    "hook_description": "A man in a car holding cash asks if you need cash fast.",
+    "format": "ugc",
+    "angle": "problem_solution",
+    "cta": "signup_download",
+    "face_first_second": true
+  },
+  "latency_s": 4.28,
+  "retries": 0,
+  "input_tokens": 3953,
+  "output_tokens": 74,
+  "model": "gemini-3.5-flash-lite"
+}

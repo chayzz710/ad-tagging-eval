@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "bold_claim",
+    "hook_description": "The video opens with a bold text showing up to $150 a day as you work.",
+    "format": "motion_graphics",
+    "angle": "benefit_outcome",
+    "cta": "signup_download",
+    "face_first_second": false
+  },
+  "latency_s": 3.02,
+  "retries": 0,
+  "input_tokens": 1553,
+  "output_tokens": 83,
+  "model": "gemini-3.5-flash-lite"
+}

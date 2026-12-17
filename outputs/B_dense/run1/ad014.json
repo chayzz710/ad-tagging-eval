@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "pain_point",
+    "hook_description": "A man in a car holds up cash and states that if you need cash fast, you should use the featured app.",
+    "format": "ugc",
+    "angle": "problem_solution",
+    "cta": "signup_download",
+    "face_first_second": true
+  },
+  "latency_s": 7.09,
+  "retries": 0,
+  "input_tokens": 16118,
+  "output_tokens": 86,
+  "model": "gemini-3.5-flash-lite"
+}

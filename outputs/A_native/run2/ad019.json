@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "bold_claim",
+    "hook_description": "The video opens with bold text offering a checking account in two minutes with up to $200.",
+    "format": "motion_graphics",
+    "angle": "benefit_outcome",
+    "cta": "signup_download",
+    "face_first_second": false
+  },
+  "latency_s": 1.84,
+  "retries": 0,
+  "input_tokens": 1495,
+  "output_tokens": 84,
+  "model": "gemini-3.5-flash-lite"
+}

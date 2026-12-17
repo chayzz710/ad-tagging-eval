@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "bold_claim",
+    "hook_description": "On-screen text and voiceover announce opening an account in two minutes and getting spotted up to $200.",
+    "format": "motion_graphics",
+    "angle": "benefit_outcome",
+    "cta": "signup_download",
+    "face_first_second": false
+  },
+  "latency_s": 7.25,
+  "retries": 0,
+  "input_tokens": 16147,
+  "output_tokens": 87,
+  "model": "gemini-3.5-flash-lite"
+}

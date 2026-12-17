@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "face_intro",
+    "hook_description": "Gary Busey introduces himself directly to the camera.",
+    "format": "talking_head",
+    "angle": "benefit_outcome",
+    "cta": "learn_more",
+    "face_first_second": true
+  },
+  "latency_s": 15.56,
+  "retries": 0,
+  "input_tokens": 49555,
+  "output_tokens": 74,
+  "model": "gemini-3.5-flash-lite"
+}

@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "text_led",
+    "hook_description": "A man and a woman hold quiet signs at a golf tournament while on-screen text introduces a POV scenario.",
+    "format": "lifestyle_montage",
+    "angle": "comparison",
+    "cta": "none",
+    "face_first_second": true
+  },
+  "latency_s": 13.27,
+  "retries": 1,
+  "input_tokens": 2092,
+  "output_tokens": 82,
+  "model": "gemini-3.5-flash-lite"
+}

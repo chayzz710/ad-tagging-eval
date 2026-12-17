@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "text_led",
+    "hook_description": "A man enthusiastically crashes a golf tournament holding signs while a woman stands beside him.",
+    "format": "lifestyle_montage",
+    "angle": "brand_story",
+    "cta": "none",
+    "face_first_second": true
+  },
+  "latency_s": 92.49,
+  "retries": 3,
+  "input_tokens": 2092,
+  "output_tokens": 79,
+  "model": "gemini-3.5-flash-lite"
+}

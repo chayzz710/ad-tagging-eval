@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "bold_claim",
+    "hook_description": "A woman holds up cash in her car with bold text reading I GOT $350 DAVE.",
+    "format": "ugc",
+    "angle": "benefit_outcome",
+    "cta": "signup_download",
+    "face_first_second": true
+  },
+  "latency_s": 19.0,
+  "retries": 1,
+  "input_tokens": 8360,
+  "output_tokens": 83,
+  "model": "gemini-3.5-flash-lite"
+}

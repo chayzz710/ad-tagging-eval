@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "face_intro",
+    "hook_description": "A man in sunglasses inside a car introduces himself and the insurance company.",
+    "format": "ugc",
+    "angle": "problem_solution",
+    "cta": "learn_more",
+    "face_first_second": true
+  },
+  "latency_s": 10.79,
+  "retries": 0,
+  "input_tokens": 2951,
+  "output_tokens": 76,
+  "model": "gemini-3.5-flash-lite"
+}

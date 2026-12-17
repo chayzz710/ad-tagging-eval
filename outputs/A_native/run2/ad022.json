@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "bold_claim",
+    "hook_description": "The video starts with large dollar amounts displayed on screen highlighting daily pay options.",
+    "format": "motion_graphics",
+    "angle": "benefit_outcome",
+    "cta": "signup_download",
+    "face_first_second": false
+  },
+  "latency_s": 4.75,
+  "retries": 0,
+  "input_tokens": 1404,
+  "output_tokens": 78,
+  "model": "gemini-3.5-flash-lite"
+}

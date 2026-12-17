@@ -7,14 +7,14 @@ import argparse
 import csv
 import json
 from pathlib import Path
-from statistics import mean
+from statistics import mean, median
 
 from schema import SCORED_FIELDS
 
 ROOT = Path(__file__).resolve().parent.parent
 SETUPS = ["A_native", "B_dense", "C_sparse"]
-PRICE_IN_PER_M = 0.0   # USD per 1M input tokens  -> fill in
-PRICE_OUT_PER_M = 0.0  # USD per 1M output tokens -> fill in
+PRICE_IN_PER_M = 0.3 
+PRICE_OUT_PER_M = 2.5 
 
 
 def norm(v):
@@ -43,7 +43,7 @@ def main():
         for field in SCORED_FIELDS:
             row[field] = round(mean(
                 norm(preds[i]["tags"][field]) == norm(truth[i][field]) for i in ids), 3)
-        row["avg_latency_s"] = round(mean(preds[i]["latency_s"] for i in ids), 2)
+        row["median_latency_s"] = round(median(preds[i]["latency_s"] for i in ids), 2)
         row["avg_input_tokens"] = int(mean(preds[i]["input_tokens"] for i in ids))
         row["cost_per_ad_usd"] = round(mean(
             preds[i]["input_tokens"] / 1e6 * PRICE_IN_PER_M

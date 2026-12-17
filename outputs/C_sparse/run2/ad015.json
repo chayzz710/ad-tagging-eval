@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "bold_claim",
+    "hook_description": "A person holds cash outdoors in the snow while text states up to 500 dollars in 5 minutes or less.",
+    "format": "ugc",
+    "angle": "benefit_outcome",
+    "cta": "signup_download",
+    "face_first_second": true
+  },
+  "latency_s": 6.13,
+  "retries": 0,
+  "input_tokens": 3969,
+  "output_tokens": 87,
+  "model": "gemini-3.5-flash-lite"
+}

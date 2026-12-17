@@ -1,0 +1,15 @@
+{
+  "tags": {
+    "hook_type": "bold_claim",
+    "hook_description": "A large $200 dollar amount appears prominently on screen in the first 3 seconds.",
+    "format": "motion_graphics",
+    "angle": "benefit_outcome",
+    "cta": "signup_download",
+    "face_first_second": false
+  },
+  "latency_s": 6.12,
+  "retries": 0,
+  "input_tokens": 15011,
+  "output_tokens": 82,
+  "model": "gemini-3.5-flash-lite"
+}
